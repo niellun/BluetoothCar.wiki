@@ -15,7 +15,7 @@ The components are:
 Our second prototype was made of plastic. However, empirically we found, that the power of the servomotors was not suffice to translate the RC vehicle. Therefore, we had to use different motors, more powerful, which also had different shape and size. Thereby, we had to change the model design of the body to fit those motors. In this way the side and bottom panels of the carcass were modified. 
 
 The video:
-
+![]()
 The components are:
 - Body (carcass) made of plastic
 - Battery pack
