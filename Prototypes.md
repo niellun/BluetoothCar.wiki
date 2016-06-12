@@ -22,4 +22,4 @@ The components are:
 - 2 servo motors
 
 ##Final Prototype
-Our final prototype was made of plastic had more powerful servo motors than originally was planned. In this prototype  
+Our final prototype was made of plastic and had more powerful servo motors than originally was planned. In this prototype  
