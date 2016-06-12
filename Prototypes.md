@@ -34,3 +34,5 @@ The components are:
 - BLE Nano micro controller
 
 The Video:
+https://github.com/niellun/BluetoothCar/blob/master/Media/fFinal%20prototype%202.mov
+https://github.com/niellun/BluetoothCar/blob/master/Media/final%20prototype.webm
