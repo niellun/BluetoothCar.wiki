@@ -6,7 +6,7 @@ The design involves laser cut frame and 3D printed ball as rear chassis.
 
 ![](https://github.com/niellun/BluetoothCar/blob/master/Media/parts.jpg)
 
-The vehicle's frame consists of six parts which form the carcass of the car (front panel, back panel, bottom panel, upper panel, and two side panels). [a photo of these parts]. Each part has a lugs and/or grooves, so all parts could be assembled together. In order to reduce costs and time, we decided to use laser cutting machine instead of 3D printer. All parts were cut from a single 4mm  thick plastic sheet. The body sketch was made using Autocad software. The sketch's line thickness had to correspond to laser beam thickness, which was 0.02 mm
+The vehicle's frame consists of six parts which form the carcass of the car (front panel, back panel, bottom panel, upper panel, and two side panels). In order to reduce costs and time, we decided to use laser cutting machine instead of 3D printer. All parts were cut from a single 4mm  thick plastic sheet. The body sketch was made using Autocad software. The sketch's line thickness had to correspond to laser beam thickness, which was 0.02 mm
 
 ## 3D printed rear wheel
 
