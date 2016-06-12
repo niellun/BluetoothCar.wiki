@@ -32,3 +32,5 @@ The components are:
 - Rear wheel
 - Rear wheel holder
 - BLE Nano micro controller
+
+The Video:
