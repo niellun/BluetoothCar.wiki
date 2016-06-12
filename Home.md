@@ -2,6 +2,8 @@
 
 The project was to create a bluetooth controllable car based on arm mbed platform
 
-> Components
-> Parts
-> Prototypes
+[Components](#components)
+
+[Parts](#parts)
+
+[Prototypes](#prototypes)
