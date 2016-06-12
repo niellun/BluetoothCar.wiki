@@ -15,14 +15,15 @@ The components are:
 Our second prototype was made of plastic. However, empirically we found, that the power of the servomotors was not suffice to translate the RC vehicle. Therefore, we had to use different motors, more powerful, which also had different shape and size. Thereby, we had to change the model design of the body to fit those motors. In this way the side and bottom panels of the carcass were modified. 
 
 The video:
-![]()
+![](https://github.com/niellun/BluetoothCar/blob/master/Media/second%20Prototype.mov)
+
 The components are:
 - Body (carcass) made of plastic
 - Battery pack
 - 2 servo motors
 
 ##Final Prototype
-Our final prototype was made of plastic and had more powerful servo motors than originally was planned. In this prototype we have assembled all the necessary components needed for the full functionality. 
+Our final prototype was made of plastic and had more powerful servo motors than originally was planned. In this prototype we have assembled all the necessary components needed for the full functionality. However, 3V MOT1 motors turned out to be not powerful enought to be able to translate the car.
 
 The components are:
 -  Body (carcass) made of plastic
