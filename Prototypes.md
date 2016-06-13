@@ -23,7 +23,8 @@ The components are:
 - 2 servo motors
 
 ##Final Prototype
-Our final prototype was made of plastic and had more powerful servo motors than originally was planned. In this prototype we have assembled all the necessary components needed for the full functionality. However, 3V MOT1 motors turned out to be not powerful enought to be able to translate the car.
+Our final prototype was made of plastic and had more powerful servo motors than originally was planned. In this prototype we have assembled all the necessary components needed for the full functionality. However, 3V MOT1 motors turned out to be not powerful enought to be able to translate the car easily. Apart from that, everything works as expected.
+Also, an android application has been developed for the remote control functionality, which includes starting/stopping the servo motors, left/right steering, turning on/off headlights. 
 
 The components are:
 -  Body (carcass) made of plastic
